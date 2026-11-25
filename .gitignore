@@ -28,6 +28,7 @@ __pycache__/
 *.py[cod]
 .venv/
 .pytest_cache/
+mise.toml
 
 # IDEs e editores
 .vscode/
